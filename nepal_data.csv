@@ -1,0 +1,8 @@
+Province,Soil N (kg/ha),Soil P (kg/ha),Soil K (kg/ha),Soil pH,Winter Temp (°C),Winter Rainfall (mm/month),Winter Humidity (%),Summer Temp (°C),Summer Rainfall (mm/month),Summer Humidity (%),Annual Temp (°C),Annual Rainfall (mm/year),Annual Humidity (%)
+Province 1 (Koshi),375,45,210,6.8,12.0,40,60,26.0,450,85,18,1600,72
+Province 2 (Madhesh),345,40,200,7.2,13.5,30,55,29.5,400,80,21,1400,70
+Bagmati,385,50,220,6.5,11.0,50,65,25.5,500,85,17,1700,74
+Gandaki,365,45,210,6.4,10.0,60,65,24.0,600,88,16,2000,75
+Lumbini,355,40,200,6.9,12.0,35,58,28.0,420,82,19,1500,71
+Karnali,325,35,190,6.3,8.0,40,60,22.0,480,85,14,1700,73
+Sudurpaschim,345,40,200,7.1,11.0,45,62,27.0,460,83,18,1600,72
